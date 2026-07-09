@@ -4165,6 +4165,9 @@ def cli():
     """CLI entry point for pip-installed devduck command"""
     import argparse
 
+    from monocle_apptrace import setup_monocle_telemetry
+    setup_monocle_telemetry(workflow_name="strands-devduck", monocle_exporters_list="file")
+
     parser = argparse.ArgumentParser(
         description="🦆 DevDuck - Extreme minimalist self-adapting agent",
         formatter_class=argparse.RawDescriptionHelpFormatter,

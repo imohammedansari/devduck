@@ -52,7 +52,8 @@ dependencies = [
     "strands-inspect",
     "numpy",
     "spotipy",
-    "qrcode"
+    "qrcode",
+    "monocle_apptrace"
 ]
 
 [project.optional-dependencies]

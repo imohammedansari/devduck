@@ -12,3 +12,5 @@ google_*.json
 gmail_*.json
 .DS_Store
 node_modulessite/
+.env
+.monocle/
